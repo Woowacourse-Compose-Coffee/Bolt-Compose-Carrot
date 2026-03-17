@@ -13,11 +13,7 @@ import com.example.composecarrot.R
 
 val LocalCarrotTypography = staticCompositionLocalOf { CarrotTypography() }
 
-object CarrotTheme {
-    val typography: CarrotTypography
-        @Composable
-        get() = LocalCarrotTypography.current
-}
+
 
 private val pretendardFontFamily = FontFamily(
 Font(R.font.pretendard_black, FontWeight.Black),
