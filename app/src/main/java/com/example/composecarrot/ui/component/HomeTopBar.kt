@@ -13,7 +13,6 @@ import androidx.compose.ui.unit.dp
 @Composable
 fun HomeTopBar(
     city: String,
-    onCityClick: () -> Unit,
     onSearchClick: () -> Unit,
     onMenuClick: () -> Unit,
     onNotificationClick: () -> Unit,
@@ -26,8 +25,7 @@ fun HomeTopBar(
         verticalAlignment = Alignment.CenterVertically,
     ) {
         CityDropDown(
-            city = city,
-            onClick = onCityClick,
+            city = city
         )
 
         TopBarButtonGroup(
@@ -43,7 +41,6 @@ fun HomeTopBar(
 private fun HomeTopBarPreview() {
     HomeTopBar(
         city = "가락2동",
-        onCityClick = {},
         onSearchClick = {},
         onMenuClick = {},
         onNotificationClick = {}

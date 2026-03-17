@@ -1,6 +1,5 @@
 package com.example.composecarrot.ui.component
 
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
 import androidx.compose.material3.Icon
@@ -17,12 +16,10 @@ import com.example.composecarrot.ui.theme.CarrotTheme
 @Composable
 fun CityDropDown(
     city: String,
-    onClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     Row(
-        modifier = modifier
-            .clickable(onClick = onClick),
+        modifier = modifier,
         horizontalArrangement = Arrangement.spacedBy(2.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
@@ -43,6 +40,5 @@ fun CityDropDown(
 private fun CityDropDownPreview() {
     CityDropDown(
         city = "가락2동",
-        onClick = {},
     )
 }
