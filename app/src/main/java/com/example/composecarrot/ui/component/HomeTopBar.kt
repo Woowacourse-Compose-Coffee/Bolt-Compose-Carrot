@@ -16,9 +16,10 @@ fun HomeTopBar(
     onSearchClick: () -> Unit,
     onMenuClick: () -> Unit,
     onNotificationClick: () -> Unit,
+    modifier: Modifier = Modifier
 ) {
     Row(
-        modifier = Modifier
+        modifier = modifier
             .fillMaxWidth()
             .padding(start = 16.dp, end = 24.dp),
         horizontalArrangement = Arrangement.SpaceBetween,
